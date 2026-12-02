@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guilhem Chancelier ePortfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="ePortfolio de Guilhem Chancelier, élève ingénieur à l'ENSEEIHT (MF2E, Eau et environnement).">
@@ -173,11 +178,6 @@ footer .wrap{padding-block:var(--s6);display:flex;flex-wrap:wrap;gap:var(--s3) v
 <style>sup{font-size:.7em;line-height:0}@media (max-width:640px){#pitch-card{grid-template-columns:1fr!important}}</style>
 
 <style>
-/* Photos */
-.brand{flex-direction:row;align-items:center;gap:.85rem}
-.brand-logo{height:40px;width:auto;display:block;border-radius:3px}
-.brand-text{display:flex;flex-direction:column}
-
 /* En-tête : identité au-dessus, onglets en dessous (ordinateur) ; tiroir (mobile) */
 html{scroll-padding-top:120px}
 .bar{display:flex;flex-direction:column;align-items:stretch}
@@ -280,6 +280,8 @@ nav.main a[aria-current="page"]{color:var(--river);border-bottom-color:var(--riv
 .media.duo{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--wash)}
 .media.duo img{min-height:0}
 </style>
+</head>
+<body>
 <a class="skip" href="#content">Aller au contenu</a>
 
 <header>
@@ -288,7 +290,7 @@ nav.main a[aria-current="page"]{color:var(--river);border-bottom-color:var(--riv
     <a class="brand" href="#home"><img class="brand-logo" src="photos/logo-n7.png" alt="Toulouse INP · ENSEEIHT"><span class="brand-text"><b>Guilhem Chancelier</b><span>ENSEEIHT · MF2E · Eau et environnement</span></span></a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
-    <nav class="main" id="nav" aria-label="Navigation principale">
+    <nav class="main" id="nav" aria-label="Navigation principale" lang="en">
       <a href="#home" data-view="home">Home</a>
       <a href="#engineering-courses" data-view="engineering-courses">Engineering Courses</a>
       <a href="#career-development" data-view="career-development">Career Development</a>
@@ -300,7 +302,7 @@ nav.main a[aria-current="page"]{color:var(--river);border-bottom-color:var(--riv
   </div>
 </header>
 
-<main id="content" class="wrap" lang="fr">
+<main id="content" class="wrap">
 
 <!-- ============ HOME ============ -->
 <div class="view" id="home" data-title="Home">
@@ -309,7 +311,7 @@ nav.main a[aria-current="page"]{color:var(--river);border-bottom-color:var(--riv
       <div>
         <p class="kicker">Élève ingénieur · Mécanique des fluides et environnement</p>
         <h1>Concevoir l'énergie propre et <em>préserver l'eau.</em></h1>
-        <p class="lead">Élève en 2<sup>eme</sup> année du cycle ingénieur (M1) à l'ENSEEIHT (Toulouse INP), dans le département Mécanique des fluides, énergétique et environnement (MF2E). Je veux mettre la mécanique des fluides au service d'une électricité propre et renouvelable, produite en préservant l'environnement.</p>
+        <p class="lead">Élève en 2<sup>e</sup> année du cycle ingénieur (M1) à l'ENSEEIHT (Toulouse INP), dans le département Mécanique des fluides, énergétique et environnement (MF2E). Je veux mettre la mécanique des fluides au service d'une électricité propre et renouvelable, produite en préservant l'environnement.</p>
         <div class="target">
           <span class="label">Objectif professionnel</span>
           <strong>Ingénieur en électrification responsable</strong>
@@ -398,7 +400,7 @@ nav.main a[aria-current="page"]{color:var(--river);border-bottom-color:var(--riv
   <div class="view-head">
     <p class="kicker">Projet personnel et professionnel (PPP)</p>
     <h2>Career Development</h2>
-    <p class="lead">Mon projet professionnel a été construit au fil de mes expériences ainsi que des différentes personnes avec qui j'ai pu échanger. J'ai ainsi pu décrire trois voies professionelles vers lesquelles je souhaite orienter ma carrière futur.</p>
+    <p class="lead">Mon projet professionnel a été construit au fil de mes expériences ainsi que des différentes personnes avec qui j'ai pu échanger. J'ai ainsi pu décrire trois voies professionnelles vers lesquelles je souhaite orienter ma carrière future.</p>
     <nav class="subnav" aria-label="Dans cet onglet">
       <a href="#ppp-plans">Trajectoires</a>
       <a href="#ppp-roadmap">Feuille de route</a>
@@ -515,7 +517,7 @@ nav.main a[aria-current="page"]{color:var(--river);border-bottom-color:var(--riv
   <section class="block" id="ppp-experience">
     <div class="block-head"><h3>Expériences</h3></div>
     <div class="timeline">
-      <div class="tl future"><span class="when">2027 · 17 semaines · en discussion</span><h4>Stage ·dans un projet de centrale hydroélectrique, Madagascar</h4><p> Recherche de stage dans le domaine de la production hydroélectrique auprès de plusieur entrprise.</p></div>
+      <div class="tl future"><span class="when">2027 · 17 semaines · en discussion</span><h4>Stage · dans un projet de centrale hydroélectrique, Madagascar</h4><p>Recherche de stage dans le domaine de la production hydroélectrique auprès de plusieurs entreprises.</p></div>
       <div class="tl"><span class="when">Été 2026 · 2 mois</span><h4>Ouvrier agricole saisonnier · Villeveyrac (34)</h4><p>Récolte et entretien de cultures. Un travail physique en extérieur qui m'a montré concrètement comment est produite notre alimentation.</p></div>
       <div class="tl"><span class="when">2022</span><h4>Stage de terrain · Endangered Species International, République du Congo</h4><p>Observation de gorilles des plaines de l'Ouest en forêt tropicale secondaire et collecte de données sur la biodiversité, dans des conditions exigeantes.</p></div>
       <div class="tl"><span class="when">2021</span><h4>Stage découverte · Biotope, Mèze (34)</h4><p>Découverte du métier d'ingénieur écologue dans un bureau d'études environnementales.</p></div>
@@ -549,7 +551,7 @@ nav.main a[aria-current="page"]{color:var(--river);border-bottom-color:var(--riv
   <section class="block">
     <div class="block-head"><h3>Feuille de route de mobilité</h3></div>
     <div class="ctl">
-      <div class="ctl-item right future"><div class="ctl-text"><span class="when">2027 · 17 semaines · prévu</span><h4>Madagascar · stage en entreprise dans une centrale hyroélectrique.</h4><p> Compétences visées : travail en équipe internationale, adaptation au terrain, pratique professionnelle du français et de l'anglais.</p></div><span class="ctl-dot" aria-hidden="true"></span><figure class="ctl-photo"><img src="photos/barrage-madagascar.jpg" alt="Petit barrage hydroélectrique à Madagascar" loading="lazy"><figcaption>Petite centrale hydroélectrique à Madagascar · photo : ministère de l'Énergie de Madagascar</figcaption></figure></div>
+      <div class="ctl-item right future"><div class="ctl-text"><span class="when">2027 · 17 semaines · prévu</span><h4>Madagascar · stage en entreprise dans une centrale hydroélectrique.</h4><p>Compétences visées : travail en équipe internationale, adaptation au terrain, pratique professionnelle du français et de l'anglais.</p></div><span class="ctl-dot" aria-hidden="true"></span><figure class="ctl-photo"><img src="photos/barrage-madagascar.jpg" alt="Petit barrage hydroélectrique à Madagascar" loading="lazy"><figcaption>Petite centrale hydroélectrique à Madagascar · photo : ministère de l'Énergie de Madagascar</figcaption></figure></div>
       <div class="ctl-item left now"><div class="ctl-text"><span class="when">2025–2027</span><h4>ENSEEIHT, Toulouse</h4><p>Admission en école d'ingénieur à l'ENSEEIHT.</p></div><span class="ctl-dot" aria-hidden="true"></span><figure class="ctl-photo"><img src="photos/enseeiht.jpg" alt="Le bâtiment de l'ENSEEIHT au bord du canal du Midi, à Toulouse" loading="lazy"><figcaption>L'ENSEEIHT au bord du canal, Toulouse · photo : ENSEEIHT</figcaption></figure></div>
       <div class="ctl-item right "><div class="ctl-text"><span class="when">2022 · avant l'ENSEEIHT</span><h4>République du Congo · mission de suivi des gorilles</h4><p>Mission de terrain bénévole avec Endangered Species International, dans la région de Kakamoéka.</p></div><span class="ctl-dot" aria-hidden="true"></span><figure class="ctl-photo"><img src="photos/congo-1.jpg" alt="Village entouré de forêt tropicale, vu du ciel, République du Congo" loading="lazy"></figure></div>
       <div class="ctl-item left "><div class="ctl-text"><span class="when">2019 · avant l'ENSEEIHT</span><h4>Ontario, Canada · échange scolaire de 3 mois</h4><p>Famille d'accueil et lycée local : une immersion qui a nettement amélioré mon anglais.</p></div><span class="ctl-dot" aria-hidden="true"></span><figure class="ctl-photo"><img src="photos/canada.jpg" alt="Rue du centre-ville de Guelph, Ontario" loading="lazy"></figure></div>
@@ -645,7 +647,7 @@ Calcul : 2 × 8 750 × 0,16 = 2 800 kg CO₂e ≈ 2,8 t CO₂e</div>
   <div class="view-head">
     <p class="kicker">En dehors des cours</p>
     <h2>Sport &amp; Activities</h2>
-    <p class="lead">Mes activités en disent beaucoup sur moi : je suis un passionnée de nature et de musique.</p>
+    <p class="lead">Mes activités en disent beaucoup sur moi : je suis un passionné de nature et de musique.</p>
   </div>
   <div class="sport-list">
     <article class="card sport framed">
@@ -755,6 +757,7 @@ Calcul : 2 × 8 750 × 0,16 = 2 800 kg CO₂e ≈ 2,8 t CO₂e</div>
     var view = target ? (target.classList.contains('view') ? target : target.closest('.view')) : null;
     if(!view) view = document.getElementById('home');
     views.forEach(function(v){ v.hidden = (v !== view); });
+    document.title = (view.id === 'home') ? 'Guilhem Chancelier ePortfolio' : view.dataset.title + ' · Guilhem Chancelier';
     links.forEach(function(a){ if(a.dataset.view === view.id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
     nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false');
     if(target && target !== view){ target.scrollIntoView(); } else { window.scrollTo(0,0); }
@@ -812,3 +815,5 @@ Calcul : 2 × 8 750 × 0,16 = 2 800 kg CO₂e ≈ 2,8 t CO₂e</div>
   renderGallery();
 })();
 </script>
+</body>
+</html>
